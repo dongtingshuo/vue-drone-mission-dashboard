@@ -2,10 +2,11 @@
 
 中文 | [English](#ai-assisted-drone-real-time-monitoring-and-mission-control-system)
 
-[![CI](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/ci.yml)
-[![Docs](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/docs.yml)
+[![CI](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/ci.yml)
+[![Docs](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/docs.yml)
 [![Vue 3](https://img.shields.io/badge/Vue-3-42b883.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
+[![Vite build](https://img.shields.io/badge/Vite-build-646CFF?logo=vite&logoColor=white)](package.json)
 
 一个基于 Vue 3 + Vite 的无人机任务控制前端项目，面向巡检、安防、农田监测等场景，提供实时飞行状态、航点规划、航拍识别和任务记录管理等工作台能力。
 

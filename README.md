@@ -3,6 +3,7 @@
 中文 | [English](#ai-assisted-drone-real-time-monitoring-and-mission-control-system)
 
 [![CI](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/ci.yml)
+[![Docs](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/vue-drone-mission-dashboard/actions/workflows/docs.yml)
 [![Vue 3](https://img.shields.io/badge/Vue-3-42b883.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
 
@@ -229,3 +230,5 @@ The generated `dist/` directory uses relative asset paths and hash routing, so i
 - This project does not send commands to a real aircraft and must not be used as a production ground station or safety-critical system.
 - A real integration requires authentication, authorization, command confirmation, telemetry integrity checks, link-loss protection, geofencing, audit logs, and server-side validation.
 - See [SECURITY.md](./SECURITY.md).
+
+[Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)

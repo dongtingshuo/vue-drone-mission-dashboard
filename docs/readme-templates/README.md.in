@@ -8,6 +8,14 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
 [![Vite build](https://img.shields.io/badge/Vite-build-646CFF?logo=vite&logoColor=white)](package.json)
 
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES%20modules-F7DF1E?style=flat&logo=javascript&logoColor=white)](package.json)
+[![Pinia](https://img.shields.io/badge/Pinia-State%20management-334155?style=flat)](package.json)
+[![Vue Router](https://img.shields.io/badge/Vue%20Router-Routing-42b883?style=flat)](package.json)
+[![ECharts](https://img.shields.io/badge/ECharts-Visualization-AA344D?style=flat)](package.json)
+[![Node.js](https://img.shields.io/badge/Node.js-22%20CI-339933?style=flat&logo=nodedotjs&logoColor=white)](.github/workflows/ci.yml)
+[![Checks](https://img.shields.io/badge/Checks-Lint%20%2F%20npm%20audit-334155?style=flat)](.github/workflows/ci.yml)
+![Data](https://img.shields.io/badge/Data-Simulated-64748b?style=flat)
+
 一个基于 Vue 3 + Vite 的无人机任务控制前端项目，面向巡检、安防、农田监测等场景，提供实时飞行状态、航点规划、航拍识别和任务记录管理等工作台能力。
 
 {{simulation_scope_zh}}
